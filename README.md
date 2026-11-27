@@ -1,12 +1,12 @@
 # Portafolio
 
 ## Proyectos realizados
-###Productos Gamejams  
+### Productos Gamejams  
 [Better in Stereo](https://kuroenez.itch.io/better-in-stereo)
 
 [El Bosque Interminable](https://kuroenez.itch.io/unending-forest)
 
-###Prototipos de Unity Learn
+### Prototipos de Unity Learn
 [Whack-a-food!](https://play.unity.com/en/games/d8443f7d-ef13-4c16-bc38-a3211402f834/whack-a-food)
 
 [Balloon Challenge](https://play.unity.com/en/games/56fdc81c-668f-4568-8337-e9e889a72469/balloon-challenge)
